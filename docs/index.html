@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Santiago Sanchez | Ingeniero en Electrónica y Telecomunicaciones, analista de datos</title>
+  <meta name="description" content="Ingeniero en Electrónica y Telecomunicaciones de la Universidad del Cauca. Real Time Analyst, datos y automatización con IA.">
+  <style>
+    :root {
+      --bg: #0f2a3d;
+      --ink: #eef4f6;
+      --muted: #a9bcc6;
+      --line: #35566b;
+      --accent: #f2b134;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    main { max-width: 560px; margin: 0 auto; padding: 40px 20px 32px; }
+    .signal { width: 100%; height: auto; display: block; margin-bottom: 24px; }
+    .signal path {
+      fill: none; stroke: var(--accent); stroke-width: 3;
+      stroke-linecap: round; stroke-linejoin: round;
+      stroke-dasharray: 1400; stroke-dashoffset: 1400;
+      animation: draw 2.2s ease-out forwards;
+    }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    h1 { font-size: 2.2rem; line-height: 1.15; margin: 0 0 6px; font-weight: 700; }
+    .role { font-size: 1.1rem; margin: 0 0 4px; }
+    .place { color: var(--muted); margin: 0 0 24px; }
+    p { margin: 0 0 16px; max-width: 62ch; }
+    h2 { font-size: 1.25rem; margin: 40px 0 12px; }
+    .links { display: grid; gap: 14px; margin-top: 28px; }
+    .links a {
+      display: block; text-align: center; text-decoration: none;
+      color: var(--ink); font-weight: 600;
+      padding: 13px 16px; border: 2px solid var(--ink); border-radius: 6px;
+      transition: background .15s, color .15s, border-color .15s;
+    }
+    .links a:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .stack { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .stack li { margin: 0; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; }
+    footer { margin-top: 48px; color: var(--muted); font-size: .85rem; text-align: center; }
+    footer a { color: var(--muted); }
+    @media (prefers-reduced-motion: reduce) {
+      .signal path { animation: none; stroke-dashoffset: 0; }
+      .links a { transition: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <svg class="signal" viewBox="0 0 600 80" role="img" aria-label="Una señal analógica que se convierte en digital">
+      <path d="M0 40 C40 0 80 0 120 40 S200 80 240 40 S320 0 360 40 L380 40 L380 12 L420 12 L420 68 L460 68 L460 12 L500 12 L500 68 L540 68 L540 40 L600 40"/>
+    </svg>
+
+    <h1>Sansane</h1>
+    <p class="role">Ingeniero en Electrónica y Telecomunicaciones, analista de datos</p>
+    <p class="place">Cartagena, Colombia · Universidad del Cauca</p>
+
+    <p>
+      Soy Real Time Analyst en BPOLabs: me encargo de la reportería y de las
+      alertas de operaciones de servicio al cliente, y trabajo con datos de
+      distintos CRMs. Soy el RTA principal de una campaña de encuestas políticas
+      en USA.
+    </p>
+    <p>
+      Mi base en ingeniería me enseñó a convertir señales en información. Hoy
+      hago lo mismo con los datos de una operación y automatizo todo lo que se repite.
+    </p>
+
+    <nav class="links" aria-label="Enlaces">
+      <a href="https://github.com/sansanetech?tab=repositories">Mis proyectos en GitHub</a>
+      <!-- Reemplaza TU-USUARIO, TU-PERFIL y TU-CORREO por tus datos reales -->
+      <a href="https://www.linkedin.com/in/TU-USUARIO/">Conecta conmigo en LinkedIn</a>
+      <a href="https://platzi.com/p/TU-PERFIL/">Mis cursos y certificados en Platzi</a>
+      <a href="mailto:TU-CORREO@ejemplo.com">Escríbeme por correo</a>
+    </nav>
+
+    <h2>Lo que uso</h2>
+    <ul class="stack">
+      <li>Excel</li>
+      <li>Power Query</li>
+      <li>Power BI</li>
+      <li>DAX</li>
+      <li>SQL</li>
+      <li>MySQL</li>
+      <li>Python</li>
+      <li>n8n</li>
+      <li>Agentes de IA</li>
+      <li>Notion</li>
+    </ul>
+
+    <h2>En lo que trabajo</h2>
+    <ul>
+      <li>Consolidación automática de reportes diarios con Power Query.</li>
+      <li>Medidas DAX para clasificar el desempeño de agentes por cuartiles.</li>
+      <li>Un agente de IA en n8n, conectado a Telegram, para llevar mis finanzas personales.</li>
+      <li>Curso de Python orientado a objetos.</li>
+    </ul>
+
+    <h2>Formación</h2>
+    <ul>
+      <li>Ingeniería en Electrónica y Telecomunicaciones, Universidad del Cauca.</li>
+      <li>Ruta Data Analyst en Platzi (2026).</li>
+      <li>Cursos de SQL y MySQL, Python, Power BI, DAX, Excel, n8n y agentes de IA.</li>
+    </ul>
+
+    <footer>
+      Plantilla base de Brandon Nilsson, adaptada.
+    </footer>
+  </main>
+
+  <!-- This pre-lander was created by Brandon Nilsson -->
+  <!-- You're welcome to edit, reproduce and change this template as long as original contributation stays present on the website at all times.  -->
+</body>
+</html>
